@@ -1,0 +1,15 @@
+using System;
+
+public class NewBaseType
+{
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    static void Main()
+    {
+        string samanlik;
+        samanlik = Console.ReadLine();
+        string igne;
+        igne = Console.ReadLine();
+        int arayis = samanlik.IndexOf(igne);
+        Console.WriteLine(igne + "kısmı, " + samanlik + " bütünü içinde " + arayis + ". kısımda bulundu.");
+    }
+}
