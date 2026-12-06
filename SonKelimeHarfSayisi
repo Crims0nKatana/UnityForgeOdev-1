@@ -1,0 +1,16 @@
+using System;
+
+public class NewBaseType
+{
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    static void Main()
+    {
+        string cumle;
+        cumle = Console.ReadLine();
+        string[] kelimeler = cumle.Split(' ');
+        string sonKelime = kelimeler[kelimeler.Length - 1];
+        int harf = sonKelime.Length;
+        Console.WriteLine("Cümlenin son kelimesi " + sonKelime + " kelimesidir.");
+        Console.WriteLine("Bu kelimenin harf sayısı: " + harf + " kadardır.");
+    }
+}
