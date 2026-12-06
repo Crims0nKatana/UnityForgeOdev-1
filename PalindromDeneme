@@ -8,11 +8,21 @@ public class Ödev
         string sayi1;
         sayi1 = Console.ReadLine();
 
-        char[] charArray = sayi1.ToCharArray();
-        Array.Reverse(charArray);
-        string ters = new string(charArray);
+        int sol = 0;
+        int sag = sayi1.Length - 1;
+        bool palindrom = true;
 
-        if  (sayi1 == ters)
+        while (sol < sag)
+        {
+            if (sayi1[sol] != sayi1[sag])
+            {
+                palindrom = false;
+                break;
+            }
+            sol++;
+            sag--;
+        }
+        if  (palindrom)
         {
             Console.WriteLine("Palindrom sayıdır");
         }else
