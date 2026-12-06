@@ -1,0 +1,23 @@
+using System;
+
+public class Ödev
+{
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    static void Main()
+    {
+        string sayi1;
+        sayi1 = Console.ReadLine();
+
+        char[] charArray = sayi1.ToCharArray();
+        Array.Reverse(charArray);
+        string ters = new string(charArray);
+
+        if  (sayi1 == ters)
+        {
+            Console.WriteLine("Palindrom sayıdır");
+        }else
+        {
+            Console.WriteLine("Palindrom sayı değildir");
+        }
+    }
+}
