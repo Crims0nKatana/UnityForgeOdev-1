@@ -1,0 +1,14 @@
+using System;
+
+public class NewBaseType
+{
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    static void Main()
+    {
+        string sayi;
+        sayi = Console.ReadLine();
+        double kok = Math.Sqrt(Convert.ToDouble(sayi));
+        double asagi = Math.Floor(kok);
+        Console.WriteLine("Sayının kökünün aşağı yuvarlanmış hali, " + asagi + " sayısıdır.");
+    }
+}
